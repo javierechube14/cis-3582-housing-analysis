@@ -38,7 +38,7 @@ library(scales)
 library(knitr)
 
 # Load raw SPSS microdata
-raw_cis <- read_sav("3582.sav")
+raw_cis <- suppressWarnings(read_sav("3582.sav"))
 
 
 ```
