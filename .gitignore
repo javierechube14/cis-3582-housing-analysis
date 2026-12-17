@@ -1,0 +1,4 @@
+*.sav
+.Rhistory
+.RData
+.Rproj.user/
